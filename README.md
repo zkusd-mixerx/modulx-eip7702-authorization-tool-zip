@@ -1,1 +1,1 @@
-Eip7702 autorization utility zip file
+Eip7702 authorization tool zip file
